@@ -1,0 +1,35 @@
+# ===== Keil 编译生成文件 =====
+Objects/
+Listings/
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.crf
+*.lnp
+*.htm
+*.build_log.htm
+*.dep
+*.sct
+*.iex
+*.bak
+
+# ===== Keil 配置/缓存 =====
+*.uvguix.*
+*.uvgui.*
+*.uvoptx
+DebugConfig/
+RTE/
+
+# ===== 临时文件 =====
+*.tmp
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+
+# ===== 调试器配置文件 =====
+.jlink
+*.jlink
